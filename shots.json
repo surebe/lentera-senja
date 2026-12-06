@@ -1,0 +1,22 @@
+{
+  "1-cover.jpg": {
+    "shot": "cover",
+    "query": "?shot=cover",
+    "bytes": 129047
+  },
+  "2-lantern-room.jpg": {
+    "shot": "lantern",
+    "query": "?shot=lantern",
+    "bytes": 197997
+  },
+  "3-boathouse.jpg": {
+    "shot": "boathouse",
+    "query": "?shot=boathouse",
+    "bytes": 179840
+  },
+  "4-finale.jpg": {
+    "shot": "finale",
+    "query": "?shot=finale",
+    "bytes": 99112
+  }
+}

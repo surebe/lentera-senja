@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lentera Senja — Point &amp; Click</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage" aria-label="Lentera Senja — game point and click">
+    <div id="scene-bg"><img id="scene-img" src="assets/paintings/cliff.jpg" alt="Latar adegan" draggable="false"></div>
+    <canvas id="actors" width="1280" height="720" aria-hidden="true"></canvas>
+    <div id="hotspot-layer"></div>
+    <div id="objective" role="status">
+      <span id="objective-label">Tujuan</span>
+      <span id="objective-text">Nyalakan lentera sebelum gelap.</span>
+    </div>
+    <button id="photo-btn" type="button" aria-label="Mode foto">Mode Foto</button>
+    <div id="dialogue" class="hidden" role="dialog" aria-live="polite">
+      <div id="dialogue-speaker">Nara</div>
+      <div id="dialogue-text"></div>
+      <div id="dialogue-hint">klik untuk lanjut</div>
+    </div>
+    <div id="thought" class="hidden" aria-live="polite"></div>
+    <div id="inventory" aria-label="Inventaris">
+      <div id="inventory-title">Tas Nara</div>
+      <div id="inventory-slots"></div>
+    </div>
+    <div id="finale" class="hidden" role="dialog" aria-label="Layar tamat">
+      <div id="finale-inner">
+        <div id="finale-title">TAMAT</div>
+        <div id="finale-sub">Lentera Senja menyala — perahu-perahu pulang.</div>
+        <div id="finale-stats"></div>
+        <button id="replay-btn" type="button">Main lagi</button>
+      </div>
+    </div>
+    <div id="cursor-label" class="hidden" aria-hidden="true"></div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

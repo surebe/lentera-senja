@@ -2,21 +2,21 @@
   "1-cover.jpg": {
     "shot": "cover",
     "query": "?shot=cover",
-    "bytes": 129047
+    "bytes": 138713
   },
   "2-lantern-room.jpg": {
     "shot": "lantern",
     "query": "?shot=lantern",
-    "bytes": 197997
+    "bytes": 211666
   },
   "3-boathouse.jpg": {
     "shot": "boathouse",
     "query": "?shot=boathouse",
-    "bytes": 179840
+    "bytes": 194075
   },
   "4-finale.jpg": {
     "shot": "finale",
     "query": "?shot=finale",
-    "bytes": 99112
+    "bytes": 108734
   }
 }
